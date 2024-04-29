@@ -1,6 +1,6 @@
 # Home
 
-- [LearningNotes Overview 總攬](https://github.com/KMC1911/LearningNotes/wiki/Home)
+- [LearningNotes Overview 總攬](https://github.com/zivku/MPU/wiki/TT)
 
 # Atmel-M90E26
 
