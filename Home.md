@@ -12,5 +12,5 @@ Welcome to the MPU wiki!
   - [Software Reset 重置](https://github.com/KMC1911/Atmel-M90E26/wiki/SoftwareReset)
   - [Measurement Calibration 量測較驗](https://github.com/KMC1911/Atmel-M90E26/wiki/Measurement_Calibration)
   - [Measurement 量測](https://github.com/KMC1911/Atmel-M90E26/wiki/Measurement)
-    [Measurement 量測](https://github.com/KMC1911/Atmel-M90E26/wiki/Measurement)
+    [Measurement 量測](https://github.com/KMC1911/Atmel-M90E26/wiki/Measurement)  <br>
     123456
