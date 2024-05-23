@@ -1,8 +1,15 @@
 MPU sama5d27 som1 ek
 # Vmware
-path : [https://www.vmware.com/tw/products/workstation-player/workstation-player-evaluation.html](https://www.vmware.com/tw/products/workstation-player/workstation-player-evaluation.html)
-- [LearningNotes Overview 總攬](https://github.com/zivku/MPU/wiki/TT)
+下載路徑 : [https://www.vmware.com/tw/products/workstation-player/workstation-player-evaluation.html](https://www.vmware.com/tw/products/workstation-player/workstation-player-evaluation.html)
+
+
+
 ![123](https://github.com/zivku/MPU/blob/main/image/aa.png)
+
+# Ubuntu
+下載路徑 : [https://releases.ubuntu.com/focal/](https://releases.ubuntu.com/focal/)
+
+
 # Atmel-M90E26
 
 - [M90E26 Overview 總攬](https://github.com/KMC1911/Atmel-M90E26/wiki)
