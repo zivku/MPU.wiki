@@ -1,8 +1,16 @@
 MPU sama5d27 som1 ek
 # Vmware
-下載路徑 : [https://www.vmware.com/tw/products/workstation-player/workstation-player-evaluation.html](https://www.vmware.com/tw/products/workstation-player/workstation-player-evaluation.html)
+1. 下載路徑 : [https://www.vmware.com/tw/products/workstation-player/workstation-player-evaluation.html](https://www.vmware.com/tw/products/workstation-player/workstation-player-evaluation.html)
+![1](https://github.com/zivku/MPU/blob/main/image/vm17.png)
 
-![123](https://github.com/zivku/MPU/blob/main/image/aa.png)
+
+2.	點選 Next : 
+![2](https://github.com/zivku/MPU/blob/main/image/vm_nexxt.png)
+
+3. 選擇「I accept the terms in the License Agreement」，點選Next :
+![3](https://github.com/zivku/MPU/blob/main/image/vm_nexxt.png)
+
+
 
 # Ubuntu
 下載路徑 : [https://releases.ubuntu.com/focal/](https://releases.ubuntu.com/focal/)
