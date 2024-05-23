@@ -23,4 +23,18 @@
 8. 安裝完成，點選「Finish」。<br>
 
 # Ubuntu
-下載路徑 : [https://releases.ubuntu.com/focal/](https://releases.ubuntu.com/focal/)
+1. 下載路徑 : [https://releases.ubuntu.com/focal/](https://releases.ubuntu.com/focal/)<br>
+![7](https://github.com/zivku/MPU/blob/main/image/ubuntu.png)
+
+2. VMware下選擇創建一個新虛擬機 :<br>
+![8](https://github.com/zivku/MPU/blob/main/image/creat_machine.png)
+
+3. 選擇第一步下載的Ubuntu版本 :<br>
+![9](https://github.com/zivku/MPU/blob/main/image/select_ver.png)
+
+4. 選擇位置及輸入虛擬機名稱 :<br>
+![10](https://github.com/zivku/MPU/blob/main/image/disk_path.png)
+
+5. 選擇虛擬器硬碟大小，(建議100G) :<br>
+![11](https://github.com/zivku/MPU/blob/main/image/disk_size.png)
+

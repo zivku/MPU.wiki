@@ -1,12 +1,10 @@
-MPU sama5d27 som1 ek
+MPU sama5d27_som1_ek nandflash
 # 總攬
 
-- [虛擬機](https://github.com/KMC1911/Atmel-M90E26/wiki)
+- [虛擬機環境建立](https://github.com/zivku/MPU/wiki/Virtual-Machine-Environment-Setup)
 
 
 
-# Ubuntu
-下載路徑 : [https://releases.ubuntu.com/focal/](https://releases.ubuntu.com/focal/)
 
 
 # Atmel-M90E26
