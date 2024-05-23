@@ -2,8 +2,6 @@ MPU sama5d27 som1 ek
 # Vmware
 下載路徑 : [https://www.vmware.com/tw/products/workstation-player/workstation-player-evaluation.html](https://www.vmware.com/tw/products/workstation-player/workstation-player-evaluation.html)
 
-
-
 ![123](https://github.com/zivku/MPU/blob/main/image/aa.png)
 
 # Ubuntu
