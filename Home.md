@@ -1,20 +1,8 @@
-MPU sama5d27_som1_ek nandflash
-# 總攬
+# sama5d27_som1_ek nandflash
 
 - [虛擬機環境建立](https://github.com/zivku/MPU/wiki/Virtual-Machine-Environment-Setup)
+- [共享資料夾建立](https://github.com/zivku/MPU/wiki/Create-Shared-Folder)
 
 
 
 
-
-# Atmel-M90E26
-
-- [M90E26 Overview 總攬](https://github.com/KMC1911/Atmel-M90E26/wiki)
-- [Introduce 介紹](https://github.com/KMC1911/Atmel-M90E26/wiki/Introduce)
-- [Interface 介面](https://github.com/KMC1911/Atmel-M90E26/wiki/Interface)
-- [REGISTER 暫存器](https://github.com/KMC1911/Atmel-M90E26/wiki/Register)
-  - [Software Reset 重置](https://github.com/KMC1911/Atmel-M90E26/wiki/SoftwareReset)
-  - [Measurement Calibration 量測較驗](https://github.com/KMC1911/Atmel-M90E26/wiki/Measurement_Calibration)
-  - [Measurement 量測](https://github.com/KMC1911/Atmel-M90E26/wiki/Measurement)
-    [Measurement 量測](https://github.com/KMC1911/Atmel-M90E26/wiki/Measurement)  <br>
-    123456
