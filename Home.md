@@ -1,7 +1,6 @@
 MPU sama5d27 som1 ek
 # Vmware
-path : 
-- []
+path : [https://www.vmware.com/tw/products/workstation-player/workstation-player-evaluation.html](https://www.vmware.com/tw/products/workstation-player/workstation-player-evaluation.html)
 - [LearningNotes Overview 總攬](https://github.com/zivku/MPU/wiki/TT)
 ![123](https://github.com/zivku/MPU/blob/main/image/aa.png)
 # Atmel-M90E26
