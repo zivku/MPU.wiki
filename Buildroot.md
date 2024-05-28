@@ -74,9 +74,9 @@ BR2_PACKAGE_DT_OVERLAY_MCHP=y
 18. $BR2_EXTERNAL=../buildroot-external-microchip/ make sama5d27_som1_ek_graphics_defconfig<br>
 ![3](https://github.com/zivku/MPU/blob/main/image/buildroot/BR2.png)
 
-19. $make<br>
+19.         $make<br>
 
-        等待時間4-8小時
+等待時間4-8小時
 
 20. 結束後將下列路徑下sam-ba燒錄所需檔案提出:<br>
 ![4](https://github.com/zivku/MPU/blob/main/image/buildroot/bin.png)
