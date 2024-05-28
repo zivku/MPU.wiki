@@ -17,5 +17,5 @@
 ![4](https://github.com/zivku/MPU/blob/main/image/pin/rebuild.png)
 ![5](https://github.com/zivku/MPU/blob/main/image/pin/rm.png)
 
-9. 重新make
+9. 重新make\
 ![6](https://github.com/zivku/MPU/blob/main/image/pin/make.png)
