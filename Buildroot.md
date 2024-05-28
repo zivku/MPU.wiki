@@ -1,5 +1,5 @@
 # Buildroot
-1. $sudo apt update<br>
+1.  sudo apt update
 
 2. sudo apt install open-vm-tools-desktop open-vm-tools<br>
 
