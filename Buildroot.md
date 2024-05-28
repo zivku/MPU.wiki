@@ -77,3 +77,10 @@ BR2_PACKAGE_DT_OVERLAY_MCHP=y
 19. $make<br>
 
 等待時間4-8小時
+
+20. 結束後將下列路徑下sam-ba燒錄所需檔案提出:<br>
+![4](https://github.com/zivku/MPU/blob/main/image/buildroot/bin.png)
+
+21. 放入sam-ba目錄下覆蓋原本內容(建議每個版本都備份):<br>
+![5](https://github.com/zivku/MPU/blob/main/image/buildroot/sama-ba.png)
+點選program.bat燒錄
