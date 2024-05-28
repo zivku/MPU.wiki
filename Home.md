@@ -7,7 +7,9 @@
 - [開機腳本](https://github.com/zivku/MPU/wiki/init)
 - [修改引腳定義](https://github.com/zivku/MPU/wiki/pin)
 
-# power meter
+# Power meter
+
+- [M90E36A](https://github.com/zivku/MPU/wiki/m90e36a)
 
 # SAE J1772
 
