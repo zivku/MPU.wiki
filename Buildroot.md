@@ -1,7 +1,7 @@
 # Buildroot
-1.  sudo apt update
+1.      sudo apt update
 
-2. sudo apt install open-vm-tools-desktop open-vm-tools<br>
+2.      sudo apt install open-vm-tools-desktop open-vm-tools
 
 3. $sudo apt install build-essential ccache ecj fastjar file g++ gawk \
 gettext git java-propose-classpath libelf-dev libncurses5-dev \
