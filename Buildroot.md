@@ -27,7 +27,7 @@
 
 12. [patch下載路徑](https://github.com/zivku/MPU/blob/main/0000-buildroot-external-microchip-based-on-linux4microchip-2023.04.patch)<br>
 
-13.     scp /路徑/0000-buildroot-external-microchip-based-on-linux4microchip-2023.04.patch .
+13.     cp /路徑/0000-buildroot-external-microchip-based-on-linux4microchip-2023.04.patch .
 
 14.     git apply 0000-buildroot-external-microchip-based-on-linux4microchip-2023.04.patch
 ![1](https://github.com/zivku/MPU/blob/main/image/buildroot/0000.png)
