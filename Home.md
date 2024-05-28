@@ -4,5 +4,5 @@
 - [共享資料夾建立](https://github.com/zivku/MPU/wiki/Create-Shared-Folder)
 - [Buildroot](https://github.com/zivku/MPU/wiki/Buildroot)
 - [egt Makefile](https://github.com/zivku/MPU/wiki/egt)
-
+- [開機腳本](https://github.com/zivku/MPU/wiki/init)
 
