@@ -44,7 +44,7 @@
 9. User mode SPI device driver support-> 空白鍵切換至<*> -> Save -> Exit\
 ![11](https://github.com/zivku/MPU/blob/main/image/pin/user.png)
 
-14. 重新編譯kernel : \
+14. 重新編譯kernel : 
 10.     cd buildroot-at91
 11.     make linux-rebuild
 12.     make dt-overlay-mchp-rebuild
