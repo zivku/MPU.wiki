@@ -19,3 +19,6 @@ printf "lei start"<br>
                     --exec egt-launcher -- $LAUNCHER_ARGS
 ![3](https://github.com/zivku/MPU/blob/main/image/init/sh.png)
 
+4. 回到buildroot-at91下重新make : 
+![4](https://github.com/zivku/MPU/blob/main/image/init/make.png)
+
