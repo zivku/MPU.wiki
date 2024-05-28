@@ -3,36 +3,37 @@
 
 2.      sudo apt install open-vm-tools-desktop open-vm-tools
 
-3. $sudo apt install build-essential ccache ecj fastjar file g++ gawk \
+3.      sudo apt install build-essential ccache ecj fastjar file g++ gawk \
 gettext git java-propose-classpath libelf-dev libncurses5-dev \
 libncursesw5-dev libssl-dev python python2.7-dev python3 unzip wget \
 python3-distutils python3-setuptools python3-dev rsync subversion \
-swig time xsltproc zlib1g-dev vim terminator net-tools <br>
+swig time xsltproc zlib1g-dev vim terminator net-tools
 
-4. $sudo apt-get install libssl1.0-dev<br>
+4.      sudo apt-get install libssl1.0-dev
 
-5. $mkdir git<br>
+5.      mkdir git
 
-6. $cd git<br>
+6.      cd git
 
-7. $mkdir “自訂義名稱”<br>
+7.      mkdir 自訂義名稱
 
-8. $cd “自訂義名稱”<br>
+8.      cd 自訂義名稱
 
-9. $git clone  https://github.com/linux4sam/buildroot-at91.git -b linux4microchip-2023.04<br>
+9.      git clone  https://github.com/linux4sam/buildroot-at91.git -b linux4microchip-2023.04
 
-10. $git clone  https://github.com/linux4microchip/buildroot-external-microchip.git -b linux4microchip-2023.04<br>
+10.     git clone  https://github.com/linux4microchip/buildroot-external-microchip.git -b linux4microchip-2023.04
 
-11. $cd buildroot-external-microchip<br>
+11.     cd buildroot-external-microchip
 
 12. [patch下載路徑](https://github.com/zivku/MPU/blob/main/0000-buildroot-external-microchip-based-on-linux4microchip-2023.04.patch)<br>
 
-13. $scp “/路徑/0000-buildroot-external-microchip-based-on-linux4microchip-2023.04.patch” .<br>
+13.     scp /路徑/0000-buildroot-external-microchip-based-on-linux4microchip-2023.04.patch .
 
-14. $git apply 0000-buildroot-external-microchip-based-on-linux4microchip-2023.04.patch<br>
+14.     git apply 0000-buildroot-external-microchip-based-on-linux4microchip-2023.04.patch
 ![1](https://github.com/zivku/MPU/blob/main/image/buildroot/0000.png)
 
-15. $cd configs<br>
+15.     cd configs
+23.     vim sama5d27_som1_ek_graphics_defconfig
 ![2](https://github.com/zivku/MPU/blob/main/image/buildroot/configs.png)
 
 16. 依照以下進行文件修改:<br>
@@ -69,9 +70,9 @@ BR2_PACKAGE_HOST_UBOOT_TOOLS_ENVIMAGE_SOURCE="$(BR2_EXTERNAL_MCHP_PATH)/board/mi
 +BR2_PACKAGE_HOST_UBOOT_TOOLS_ENVIMAGE_REDUNDANT=y
 BR2_PACKAGE_DT_OVERLAY_MCHP=y
 
-17. $cd ../buildroot-at91<br>
+17.     cd ../buildroot-at91
 
-18. $BR2_EXTERNAL=../buildroot-external-microchip/ make sama5d27_som1_ek_graphics_defconfig<br>
+18.     BR2_EXTERNAL=../buildroot-external-microchip/ make sama5d27_som1_ek_graphics_defconfig
 ![3](https://github.com/zivku/MPU/blob/main/image/buildroot/BR2.png)
 
 19.     make
