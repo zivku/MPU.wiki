@@ -25,7 +25,7 @@ swig time xsltproc zlib1g-dev vim terminator net-tools <br>
 
 11. $cd buildroot-external-microchip<br>
 
-12. [patch路徑](https://github.com/zivku/MPU/blob/main/0000-buildroot-external-microchip-based-on-linux4microchip-2023.04.patch)<br>
+12. [patch下載路徑](https://github.com/zivku/MPU/blob/main/0000-buildroot-external-microchip-based-on-linux4microchip-2023.04.patch)<br>
 
 13. $scp “/路徑/0000-buildroot-external-microchip-based-on-linux4microchip-2023.04.patch” .<br>
 
