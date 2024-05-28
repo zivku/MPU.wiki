@@ -5,20 +5,7 @@
 - [Buildroot](https://github.com/zivku/MPU/wiki/Buildroot)
 - [egt Makefile](https://github.com/zivku/MPU/wiki/egt)
 - [開機腳本](https://github.com/zivku/MPU/wiki/init)
-
-# 通訊界面
-
-
-
-
-# 通訊協議
-
-- [RS232]
-- [RS485]
-- [Modbus]
-- [CAN]
-- [OCPP1.6]
-- [MQTT]
+- [修改引腳定義](https://github.com/zivku/MPU/wiki/pin)
 
 # power meter
 
@@ -28,12 +15,11 @@
 
 # User Interface
 
-
 - [SSD1309]
-- [SSD1351]
 
 # Internet
 
-- [WILC3000]
-- [WILC1000]
-- [SIMCOM7600]
+- [WILC3000/1000]
+- [SIMCOM7600/7000]
+
+# Sensor
