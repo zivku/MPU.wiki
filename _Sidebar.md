@@ -9,15 +9,13 @@
 - [開機腳本](https://github.com/zivku/MPU/wiki/init)
 - [修改引腳定義](https://github.com/zivku/MPU/wiki/pin)
 
-# Power meter
-
-- [M90E36A](https://github.com/zivku/MPU/wiki/m90e36a)
-- [M90E26A](https://github.com/zivku/MPU/wiki/m90e26a)
-- [MCP39F511](https://github.com/zivku/MPU/wiki/mcp39f511)
-
 # EVSE
 
 - [SAE J1772](https://github.com/zivku/MPU/wiki/saej1772)
+- [M90E36A](https://github.com/zivku/MPU/wiki/m90e36a)
+- [M90E26A](https://github.com/zivku/MPU/wiki/m90e26a)
+- [MCP39F511](https://github.com/zivku/MPU/wiki/mcp39f511)
+- [WS2812]
 
 # BMS
 
