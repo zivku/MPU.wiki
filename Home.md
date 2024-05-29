@@ -14,6 +14,8 @@
 - [M90E26A](https://github.com/zivku/MPU/wiki/m90e26a)
 - [MCP39F511](https://github.com/zivku/MPU/wiki/mcp39f511)
 - [WS2812](https://github.com/zivku/MPU/wiki/ws2812)
+- [APA102C](https://github.com/zivku/MPU/wiki/apa102c)
+
 
 # BMS
 
