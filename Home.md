@@ -26,15 +26,5 @@
 
 - [MP1512R](https://github.com/zivku/MPU/wiki/mp1512r)
 
-# BMS
+# other
 
-# User Interface
-
-- [SSD1309]
-
-# Internet
-
-- [WILC3000/1000]
-- [SIMCOM7600/7000]
-
-# Sensor
