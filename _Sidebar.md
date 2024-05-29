@@ -13,6 +13,7 @@
 
 - [M90E36A](https://github.com/zivku/MPU/wiki/m90e36a)
 - [M90E26A](https://github.com/zivku/MPU/wiki/m90e26a)
+- [MCP39F511](https://github.com/zivku/MPU/wiki/mcp39f511)
 
 # SAE J1772
 
