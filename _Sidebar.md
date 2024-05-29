@@ -30,3 +30,4 @@
 
 # other
 
+- [TCA9548A](https://github.com/zivku/MPU/wiki/tca9548a)
