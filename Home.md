@@ -10,6 +10,7 @@
 # Power meter
 
 - [M90E36A](https://github.com/zivku/MPU/wiki/m90e36a)
+- [M90E26A](https://github.com/zivku/MPU/wiki/m90e26a)
 
 # SAE J1772
 
