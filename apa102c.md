@@ -11,7 +11,7 @@
 ![2](https://github.com/zivku/MPU/blob/main/image/apa102c/frame.png)
 
 3. LED的資料格式包含 : \
-(8bit的亮度，8bit藍色調，8bit綠色調，8bit紅色調)
+(8bit的亮度，8bit藍色調，8bit綠色調，8bit紅色調)\
 ![3](https://github.com/zivku/MPU/blob/main/image/apa102c/led.png)
 
 4. 8bit的亮度調節中，高3位為固定，所以只有0至31階的亮度變化\
