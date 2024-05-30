@@ -37,5 +37,6 @@
 
 # other
 
+- [語音-NSP2340A01G](https://github.com/zivku/MPU/wiki/NSP2340A01G)
 - [I2C多路復用-TCA9548A](https://github.com/zivku/MPU/wiki/tca9548a)
 - [EEPROM-W25Q32JV](https://github.com/zivku/MPU/wiki/w25q32jv)
