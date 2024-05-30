@@ -12,6 +12,7 @@
 # stm32 l476rg
 
 - [開發環境建立](https://github.com/zivku/MPU/wiki/stm32)
+- [printf](https://github.com/zivku/MPU/wiki/stm32_print)
 
 # nuvoton m0a23oc
 

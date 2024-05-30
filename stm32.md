@@ -15,20 +15,3 @@
 5. 在STM32cube路徑下,，選擇型號FW文件，在Example路徑下開啟所需專案。\
 ![5](https://github.com/zivku/MPU/blob/main/image/stm32/start.png)
 
-# printf
-
-1. 將發送字符指向debug  
-
-        int fputc(int ch, FILE *f)
-        {
-            HAL_UART_Transmit(&huart2, (uint8_t *)&ch, 1, 0xFFFF);
-            return ch;
-        }
-2. 將接收字符指向debug
-
-        int fgetc(FILE *f)
-        {
-            uint8_t  ch;
-            HAL_UART_Receive(&huart2, (uint8_t *)&ch, 1, 0xFFFF);
-            return  ch;
-        }

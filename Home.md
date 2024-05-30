@@ -10,6 +10,7 @@
 # stm32 l476rg
 
 - [開發環境建立](https://github.com/zivku/MPU/wiki/stm32)
+- [printf](https://github.com/zivku/MPU/wiki/stm32_print)
 
 # nuvoton m0a23oc
 
@@ -36,5 +37,5 @@
 
 # other
 
-- [TCA9548A](https://github.com/zivku/MPU/wiki/tca9548a)
-- [W25Q32JV](https://github.com/zivku/MPU/wiki/w25q32jv)
+- [I2C多路復用-TCA9548A](https://github.com/zivku/MPU/wiki/tca9548a)
+- [EEPROM-W25Q32JV](https://github.com/zivku/MPU/wiki/w25q32jv)
