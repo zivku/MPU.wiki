@@ -37,6 +37,7 @@
 
 # other
 
+- [sqlite3](https://github.com/zivku/MPU/wiki/sqlite3)
 - [壓力感測器-B109](https://github.com/zivku/MPU/wiki/b109)
 - [語音-NSP2340A01G](https://github.com/zivku/MPU/wiki/NSP2340A01G)
 - [I2C多路復用-TCA9548A](https://github.com/zivku/MPU/wiki/tca9548a)
