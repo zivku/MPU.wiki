@@ -1,6 +1,6 @@
 # sqlite3
 
-1. 創建database :\
+1. 創建database :
 
         sqlite3 yourDB_name.db
 ![1](https://github.com/zivku/MPU/blob/main/image/sqlite3/sqlite3.png)
