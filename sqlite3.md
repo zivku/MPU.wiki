@@ -1,7 +1,8 @@
 # sqlite3
 
 1. 創建database :\
-            sqlite3 yourDB_name.db
+
+        sqlite3 yourDB_name.db
 ![1](https://github.com/zivku/MPU/blob/main/image/sqlite3/sqlite3.png)
 
 2. 查看資料表結構 :\
