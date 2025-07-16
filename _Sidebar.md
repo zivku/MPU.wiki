@@ -15,6 +15,7 @@
 - [Yocto - DTS 與驅動修改說明](https://github.com/zivku/MPU/wiki/yocto_dts)
 - [Yocto - Cross Compile 教學](https://github.com/zivku/MPU/wiki/yocto_crosscompile)
 - [Yocto-App-to-Rootfs](https://github.com/zivku/MPU/wiki/yocto_app)
+- [Yocto-Uboot_env](https://github.com/zivku/MPU/wiki/yocto_uboot_env)
 
 # stm32 l476rg
 
