@@ -12,7 +12,7 @@
 
 - 🛠️ [Yocto - Cross Compile 教學](https://github.com/zivku/MPU/wiki/yocto_crosscompile)
 
-##  教學
+##  打包APP教學
 
 1. 建立放入app的recipe :
 ```
