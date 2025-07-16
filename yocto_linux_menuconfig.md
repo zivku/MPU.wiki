@@ -17,7 +17,7 @@
 ```
     MACHINE=sam9x60-curiosity bitbake virtual/kernel -c diffconfig
 ```
-3. 建立自己的layer :
+3. 建立自己的layer(如果已有自己的layer則建立相對應路徑加入.bbappend) :
 ```
     cd ~/git/sam9x60_yocto/poky
 ```
@@ -49,10 +49,11 @@
 ```
 .bbappend中貼上以下內容 :
 ```
-    FILESEXTRAPATHS:prepend := "${THISDIR}/linux-mchp/sam9x60:"
-    SRC_URI:append:sam9x60 = " \
-        file://fragment.cfg \
-    "
+FILESEXTRAPATHS:prepend := "${THISDIR}/linux-mchp/sam9x60:"
+SRC_URI:append:sam9x60 = " \
+    file://0001-sam9x60-update-device-tree-for-SPIDEV.patch \
+    file://fragment.cfg \
+"
 ```
 6. 確認layer的結構樹 :
 ```
