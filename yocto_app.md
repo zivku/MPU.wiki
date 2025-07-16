@@ -23,7 +23,7 @@ cp ~/Desktop/spitest recipes-myapps/spitest/files/
 gedit recipes-myapps/spitest/myapp.bb
 ```
 
-加入以下內容 :
+加入以下內容(以spitest檔案為例) :
 ```
 SUMMARY = "Test file copy to rootfs"
 LICENSE = "CLOSED"
