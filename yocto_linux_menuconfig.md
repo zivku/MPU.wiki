@@ -47,7 +47,7 @@
 ```
     gedit ~/git/sam9x60_yocto/meta-mycustom/recipes-kernel/linux/linux-mchp_6.6.51.bbappend
 ```
-    .bbappend中貼上以下內容 :
+.bbappend中貼上以下內容 :
 ```
     FILESEXTRAPATHS:prepend := "${THISDIR}/linux-mchp/sam9x60:"
     SRC_URI:append:sam9x60 = " \
