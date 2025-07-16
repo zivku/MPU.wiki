@@ -11,7 +11,7 @@
 - [Yocto環境建立](https://github.com/zivku/MPU/wiki/sam9x60_yocto)
 - [Yocto - Linux Menuconfig 設定教學](https://github.com/zivku/MPU/wiki/yocto_linux_menuconfig)
 - [Yocto - DTS 與驅動修改說明](https://github.com/zivku/MPU/wiki/yocto_dts)
-- [Yocto - cross-compile](https://github.com/zivku/MPU/wiki/yocto_crosscompile)
+- [Yocto - Cross Compile 教學](https://github.com/zivku/MPU/wiki/yocto_crosscompile)
 - [Yocto-App-to-Rootfs](https://github.com/zivku/MPU/wiki/yocto_app)
 
 # stm32 l476rg

@@ -3,9 +3,15 @@
 ##  前言
 
 在進行本教學前，請先確認您已建立自己的 Yocto Layer。  
-若尚未建立，建議先參考以下說明文件：
+若尚未建立，建議先參考以下相關教學，以便順利進行後續整合與開發：
+
 - 🔧 [Yocto - Linux Menuconfig 設定教學](https://github.com/zivku/MPU/wiki/yocto_linux_menuconfig)  
 - 🌳 [Yocto - DTS 與驅動修改說明](https://github.com/zivku/MPU/wiki/yocto_dts)
+
+如果您尚未熟悉如何將應用程式進行交叉編譯，請參考下列教學：
+
+- 🛠️ [Yocto - Cross Compile 教學](https://github.com/zivku/MPU/wiki/yocto_crosscompile)
+
 
 1. 建立放入app的recipe :
 ```
