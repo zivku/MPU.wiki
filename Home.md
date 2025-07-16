@@ -9,9 +9,9 @@
 
 # sam9x60
 - [Yocto環境建立](https://github.com/zivku/MPU/wiki/sam9x60_yocto)
-- [Yocto-linux-menuconfig](https://github.com/zivku/MPU/wiki/yocto_linux_menuconfig)
-- [Yocto-dts](https://github.com/zivku/MPU/wiki/yocto_dts)
-- [Yocto-APP](https://github.com/zivku/MPU/wiki/yocto_app)
+- [Yocto - Linux Menuconfig 設定教學](https://github.com/zivku/MPU/wiki/yocto_linux_menuconfig)
+- [Yocto - DTS 與驅動修改說明](https://github.com/zivku/MPU/wiki/yocto_dts)
+- [Yocto-App-to-Rootfs](https://github.com/zivku/MPU/wiki/yocto_app)
 
 # stm32 l476rg
 
