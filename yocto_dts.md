@@ -67,6 +67,9 @@ cd ~/git/sam9x60_yocto/meta-mycustom/recipes-kernel/linux/linux-mchp/sam9x60
 ```
 cp ~/git/sam9x60_yocto/poky/build-microchip/tmp/work/sam9x60_curiosity_sd-poky-linux-gnueabi/linux-mchp/6.6+git/git/0001-sam9x60-update-device-tree-for-SPIDEV.patch .
 ```
+```
+cp /home/ziv/git/sam9x60_yocto/poky/build-microchip/tmp/work/sam9x60_curiosity_sd-poky-linux-gnueabi/linux-mchp/6.6+git/fragment.cfg .
+```
 7. 建立.bbappend將dts與.cfg覆蓋在MCHP layer之上 :
 ```
 gedit ~/git/sam9x60_yocto/meta-mycustom/recipes-kernel/linux/linux-mchp_6.6.51.bbappend
@@ -89,13 +92,13 @@ source oe-init-build-env build-microchip
 ```
 tree ~/git/sam9x60_yocto/meta-mycustom/recipes-kernel/linux
 ```
-確認 layer 結構如下：
-/home/ziv/git/sam9x60_yocto/meta-mycustom/recipes-kernel/linux
-├── linux-mchp
-│ └── sam9x60
-│ ├── 0001-sam9x60-update-device-tree-for-SPIDEV.patch
-│ └── fragment.cfg
-└── linux-mchp_6.6.51.bbappend
+確認 layer 結構如下：  
+/home/ziv/git/sam9x60_yocto/meta-mycustom/recipes-kernel/linux  
+├── linux-mchp  
+│ └── sam9x60  
+│ ├── 0001-sam9x60-update-device-tree-for-SPIDEV.patch  
+│ └── fragment.cfg  
+└── linux-mchp_6.6.51.bbappend  
 
 9. 重新編譯kernel與燒錄映像 :
 ```
