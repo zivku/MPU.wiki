@@ -54,3 +54,20 @@
         file://fragment.cfg \
     "
 ```
+6. 確認layer的結構樹 :
+```
+    cd ~/git/sam9x60_yocto/poky
+```
+```
+    source oe-init-build-env build-microchip
+```
+```
+    tree ~/git/sam9x60_yocto/meta-mycustom/recipes-kernel/linux
+```
+確認layer結構如下
+/home/ziv/git/sam9x60_yocto/meta-mycustom/recipes-kernel/linux
+├── linux-mchp
+│   └── sam9x60
+│       ├── 0001-sam9x60-update-device-tree-for-SPIDEV.patch
+│       └── fragment.cfg
+└── linux-mchp_6.6.51.bbappend
