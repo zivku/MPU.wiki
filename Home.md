@@ -8,7 +8,7 @@
 - [修改引腳定義](https://github.com/zivku/MPU/wiki/pin)
 
 # sam9x60
-- [Yocto](https://github.com/zivku/MPU/wiki/yocto)
+- [Yocto](https://github.com/zivku/MPU/wiki/sam9x60_yocto)
 
 
 # stm32 l476rg
