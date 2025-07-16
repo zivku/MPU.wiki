@@ -16,6 +16,7 @@
 - [Yocto - Cross Compile 教學](https://github.com/zivku/MPU/wiki/yocto_crosscompile)
 - [Yocto-App-to-Rootfs](https://github.com/zivku/MPU/wiki/yocto_app)
 - [Yocto-Uboot_env](https://github.com/zivku/MPU/wiki/yocto_uboot_env)
+- [Yocto-加入套件與函式庫](https://github.com/zivku/MPU/wiki/yocto_lib)
 
 # stm32 l476rg
 
