@@ -7,6 +7,10 @@
 - [開機腳本](https://github.com/zivku/MPU/wiki/init)
 - [修改引腳定義](https://github.com/zivku/MPU/wiki/pin)
 
+# sam9x60
+- [Yocto](https://github.com/zivku/MPU/wiki/yocto)
+
+
 # stm32 l476rg
 
 - [開發環境建立](https://github.com/zivku/MPU/wiki/stm32)
@@ -46,4 +50,3 @@
 - [LCD-PH102600T022-ZBC](https://github.com/zivku/MPU/wiki/ph102600t022-zbc)
 - [EEPROM-W25Q32JV](https://github.com/zivku/MPU/wiki/w25q32jv)
 
-# hello
