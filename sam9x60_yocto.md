@@ -36,6 +36,7 @@
 ```
     source oe-init-build-env build-microchip
 ```
+7. 編譯燒錄映像 :
 ```
     MACHINE=sam9x60-curiosity bitbake microchip-graphics-image
 ```
