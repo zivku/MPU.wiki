@@ -71,3 +71,16 @@
 │       ├── 0001-sam9x60-update-device-tree-for-SPIDEV.patch  
 │       └── fragment.cfg  
 └── linux-mchp_6.6.51.bbappend
+7. 重新編譯kernel與燒錄映像 :
+```
+    MACHINE=sam9x60-curiosity bitbake -c clean virtual/kernel
+```
+```
+    MACHINE=sam9x60-curiosity bitbake linux-mchp -c compile -f
+```
+```
+    MACHINE=sam9x60-curiosity bitbake linux-mchp -c deploy -f
+```
+```
+    MACHINE=sam9x60-curiosity bitbake microchip-graphics-image
+```
