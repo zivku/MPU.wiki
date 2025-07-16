@@ -26,9 +26,9 @@ cd ~/git/sam9x60_yocto/poky/build-microchip/tmp/deploy/sdk
 source /opt/poky-atmel/5.0.3/environment-setup-armv5e-poky-linux-gnueabi
 ```
 
-後面就可以透過以下工具編譯
-arm-poky-linux-gnueabi-gcc
-arm-poky-linux-gnueabi-g++
+後面就可以透過以下工具編譯 :  
+arm-poky-linux-gnueabi-gcc  
+arm-poky-linux-gnueabi-g++  
 
 example :
 ```
