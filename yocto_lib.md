@@ -52,5 +52,5 @@ bitbake -s > all-available-packages.txt
 ```
 bitbake sqlite3 -e | grep ^PACKAGES=
 ```
-ziv@ubuntu:~/git/sam9x60_yocto/poky/build-microchip$ bitbake sqlite3 -e | grep ^PACKAGES=
+ziv@ubuntu:~/git/sam9x60_yocto/poky/build-microchip$ bitbake sqlite3 -e | grep ^PACKAGES=  
 PACKAGES="libsqlite3 libsqlite3-dev libsqlite3-doc sqlite3-dbg libsqlite3-staticdev sqlite3"
