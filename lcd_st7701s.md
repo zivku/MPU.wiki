@@ -10,3 +10,10 @@ gedit panel-simple.c
 ```
 按照以下進行參數修改 :
 ![1](https://github.com/zivku/MPU/blob/main/ST7701S/image/panel-simple.png)
+
+3. 進入dts路徑 :
+```
+cd /buildroot-mchp/output/build/linux-custom/arch/arm/boot/dts/microchip
+```
+參考以下文件修改 :  
+[dts連結](https://github.com/zivku/MPU/blob/ST7701S/at91-sama5d27_som1_ek.dts)
