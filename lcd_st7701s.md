@@ -16,7 +16,7 @@ gedit panel-simple.c
 cd /buildroot-mchp/output/build/linux-custom/arch/arm/boot/dts/microchip
 ```
 參考以下文件修改 :  
-[dts連結](https://github.com/zivku/MPU/blob/main/ST7701S/at91-sama5d27_som1_ek.dts)
+- [dts連結](https://github.com/zivku/MPU/blob/main/ST7701S/at91-sama5d27_som1_ek.dts)
 
 4. rebuild linux kernel :
 ```
@@ -35,5 +35,5 @@ cd /buildroot-mchp
 make
 ```
 
-5. ST7701S是透過9bit 三線SPI進行初始化的panel，而初始化代碼可以參考以下連結 :
-[init連結](https://github.com/zivku/MPU/blob/main/ST7701S/init)
+5. ST7701S是透過9bit 三線SPI進行初始化的panel，而初始化代碼可以參考以下連結 :  
+- [init連結](https://github.com/zivku/MPU/blob/main/ST7701S/init)
