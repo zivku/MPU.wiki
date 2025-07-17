@@ -28,14 +28,14 @@ make linux-menuconfig
 ```
 在選單中依序啟用以下選項：  
 ```
-    Device Drivers --->  
-        Input device support --->  
-            [*] Touchscreens --->  
-                <*> Goodix I2C touchscreen  
+Device Drivers --->  
+    Input device support --->  
+        [*] Touchscreens --->  
+            <*> Goodix I2C touchscreen  
 
-        [*] HID bus support  --->  
-            <*>   I2C HID support  --->  
-                <*> Driver for Goodix hid-i2c based devices on OF systems  
+    [*] HID bus support  --->  
+        <*>   I2C HID support  --->  
+            <*> Driver for Goodix hid-i2c based devices on OF systems  
 ```
 
 Save  
