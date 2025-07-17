@@ -20,6 +20,7 @@
 # RGB panel
 - [LCD-PH102600T022-ZBC](https://github.com/zivku/MPU/wiki/ph102600t022-zbc)
 - [LCD-ST7701S](https://github.com/zivku/MPU/wiki/lcd_st7701s)
+- [LCD-STFTGZ070FIC50RBJ50](https://github.com/zivku/MPU/wiki/lcd_stftf070)
 
 # stm32 l476rg
 
