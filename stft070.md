@@ -26,7 +26,7 @@ cd buildroot-mchp/
 ```
 make linux-menuconfig
 ```
-
+在選單中依序啟用以下選項：  
     Device Drivers --->  
         Input device support --->  
             [*] Touchscreens --->  
