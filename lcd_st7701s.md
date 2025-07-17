@@ -9,4 +9,4 @@ cd /buildroot-mchp/output/build/linux-custom/drivers/gpu/drm/panel
 gedit panel-simple.c
 ```
 按照以下進行參數修改 :
-![1](https://github.com/zivku/MPU/blob/ST7701S/image/panel-simple.png)
+![1](https://github.com/zivku/MPU/ST7701S/image/panel-simple.png)
