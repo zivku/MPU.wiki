@@ -27,6 +27,7 @@ cd buildroot-mchp/
 make linux-menuconfig
 ```
 
+```text
 Device Drivers --->  
     Input device support --->  
         [*] Touchscreens --->  
