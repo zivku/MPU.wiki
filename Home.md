@@ -17,6 +17,10 @@
 - [Yocto-加入套件與函式庫](https://github.com/zivku/MPU/wiki/yocto_lib)
 - [Yocto-NandFlash](https://github.com/zivku/MPU/wiki/yocto_sam9x60_samba)
 
+# RGB panel
+- [LCD-PH102600T022-ZBC](https://github.com/zivku/MPU/wiki/ph102600t022-zbc)
+
+
 # stm32 l476rg
 
 - [開發環境建立](https://github.com/zivku/MPU/wiki/stm32)
@@ -53,6 +57,5 @@
 - [LED](https://github.com/zivku/MPU/wiki/led)
 - [OLED-SSD1309](https://github.com/zivku/MPU/wiki/ssd1309)
 - [I2C多路復用-TCA9548A](https://github.com/zivku/MPU/wiki/tca9548a)
-- [LCD-PH102600T022-ZBC](https://github.com/zivku/MPU/wiki/ph102600t022-zbc)
 - [EEPROM-W25Q32JV](https://github.com/zivku/MPU/wiki/w25q32jv)
 
