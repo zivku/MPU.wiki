@@ -17,6 +17,7 @@
 - [Yocto-App-to-Rootfs](https://github.com/zivku/MPU/wiki/yocto_app)
 - [Yocto-Uboot_env](https://github.com/zivku/MPU/wiki/yocto_uboot_env)
 - [Yocto-加入套件與函式庫](https://github.com/zivku/MPU/wiki/yocto_lib)
+- [Yocto-NandFlash](https://github.com/zivku/MPU/wiki/yocto_sam9x60_samba)
 
 # stm32 l476rg
 
