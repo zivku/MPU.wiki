@@ -53,6 +53,7 @@
 
 # other
 
+- [Audio-wm8751](https://github.com/zivku/MPU/wiki/wm8751)
 - [sqlite3](https://github.com/zivku/MPU/wiki/sqlite3)
 - [壓力感測器-B109](https://github.com/zivku/MPU/wiki/b109)
 - [語音-NSP2340A01G](https://github.com/zivku/MPU/wiki/NSP2340A01G)
