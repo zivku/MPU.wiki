@@ -27,15 +27,15 @@ cd buildroot-mchp/
 make linux-menuconfig
 ```
 
-```text
-Device Drivers --->  
-    Input device support --->  
-        [*] Touchscreens --->  
-	        <*> Goodix I2C touchscreen  
+    Device Drivers --->  
+        Input device support --->  
+            [*] Touchscreens --->  
+                <*> Goodix I2C touchscreen  
 
-    [*] HID bus support  --->  
-	    <*>   I2C HID support  --->  
-		    <*> Driver for Goodix hid-i2c based devices on OF systems  
+        [*] HID bus support  --->  
+            <*>   I2C HID support  --->  
+                <*> Driver for Goodix hid-i2c based devices on OF systems  
+
 
 Save  
 Exit  
