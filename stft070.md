@@ -27,6 +27,7 @@ cd buildroot-mchp/
 make linux-menuconfig
 ```
 在選單中依序啟用以下選項：  
+```
     Device Drivers --->  
         Input device support --->  
             [*] Touchscreens --->  
@@ -35,7 +36,7 @@ make linux-menuconfig
         [*] HID bus support  --->  
             <*>   I2C HID support  --->  
                 <*> Driver for Goodix hid-i2c based devices on OF systems  
-
+```
 
 Save  
 Exit  
