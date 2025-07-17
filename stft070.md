@@ -18,7 +18,7 @@ cd /buildroot-mchp/output/build/linux-custom/arch/arm/boot/dts/microchip
 ```
 參考以下文件修改 :  
 - [dts連結](https://github.com/zivku/MPU/blob/main/STFT070/at91-sama5d27_som1_ek.dts)
-
+  
 4. 啟用GT911 dirver :
 ```
 cd buildroot-mchp/
