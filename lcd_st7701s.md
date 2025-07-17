@@ -16,4 +16,4 @@ gedit panel-simple.c
 cd /buildroot-mchp/output/build/linux-custom/arch/arm/boot/dts/microchip
 ```
 參考以下文件修改 :  
-[dts連結](https://github.com/zivku/MPU/blob/ST7701S/at91-sama5d27_som1_ek.dts)
+[dts連結](https://github.com/zivku/MPU/blob/main/ST7701S/at91-sama5d27_som1_ek.dts)
