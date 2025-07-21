@@ -95,21 +95,23 @@ sudo cmake .. -DUA_ENABLE_AMALGAMATION=ON -DBUILD_SHARED_LIBS=ON -DCMAKE_C_COMPI
 ```
 sudo make
 ```
-6. 下載CMake配置文件與example code :
+## 專案整合與自訂程式編譯
+1. 下載CMake配置文件與example code :
 - [CMakeLists.txt連結](https://github.com/zivku/MPU/blob/main/OPCUA/CMakeLists.txt)
 - [example code](https://github.com/zivku/MPU/tree/main/OPCUA/src)
 
-7. 回到OPCUA目錄後，將CMakeLists.txt與example code的src資料夾整個複製進來 :
+2. 回到OPCUA目錄後，將CMakeLists.txt與example code的src資料夾整個複製進來 :
 ```
 cd ~/git/opcua
 ```
+需要更改CMakeLists.txt中compiler路徑
 ```
 cp /mnt/share/holystone/OPCUA/CMakeLists.txt .
 ```
 ```
 cp -r /mnt/share/holystone/OPCUA/src/ .
 ```
-8. 編譯example code :
+3. 編譯example code :
 ```
 mkdir bin
 ```
