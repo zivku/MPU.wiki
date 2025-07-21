@@ -11,6 +11,7 @@ cd buildroot-mchp
 ```
 make menuconfig
 ```
+參照以下勾選 :
 ```
 Target packages --->
     Libraries --->
