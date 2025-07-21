@@ -6,6 +6,7 @@
 - [egt Makefile](https://github.com/zivku/MPU/wiki/egt)
 - [開機腳本](https://github.com/zivku/MPU/wiki/init)
 - [修改引腳定義](https://github.com/zivku/MPU/wiki/pin)
+- [OPCUA教學](https://github.com/zivku/MPU/wiki/opcua)
 
 # sam9x60
 - [Yocto環境建立](https://github.com/zivku/MPU/wiki/sam9x60_yocto)
