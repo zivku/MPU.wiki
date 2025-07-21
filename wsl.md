@@ -80,7 +80,7 @@ git clone https://github.com/linux4microchip/buildroot-mchp.git -b linux4microch
 BR2_EXTERNAL=../buildroot-external-microchip/ make sama5d27_som1_ek_graphics_defconfig
 ```
 
-6. 編譯環境 :
+6. 編譯環境 :  
 有修改過~/.bashrc 直接make就可以 :
 ```
 make
