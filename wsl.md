@@ -4,7 +4,7 @@
 ```
 wsl --install
 ```
-重新啟動windows :
+重新啟動windows後安裝ubuntu :
 ```
 wsl --install -d Ubuntu-22.04
 ```
