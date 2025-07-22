@@ -35,5 +35,16 @@ Kernel Image Storage Setup --->
     Flattened Device Tree --->
 ```
 ![4](https://github.com/zivku/MPU/blob/main/fastboot/image/device_tree.png)
+--
+Exit  
+Save  
+3. 重新編譯 :
+```
+export CROSS_COMPILE=~/git/som1_202404/buildroot-mchp/output/host/bin/arm-buildroot-linux-gnueabihf-
+```
+```
+make
+```
+生成的boot.bin在路徑 : at91bootstrap/build/binaries/下
 
 
