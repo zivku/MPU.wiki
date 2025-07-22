@@ -8,6 +8,7 @@
 - [修改引腳定義](https://github.com/zivku/MPU/wiki/pin)
 - [OPCUA教學](https://github.com/zivku/MPU/wiki/opcua)
 - [WSL教學](https://github.com/zivku/MPU/wiki/wsl)
+- [fastboot](https://github.com/zivku/MPU/wiki/fastboot)
 
 # sam9x60
 - [Yocto環境建立](https://github.com/zivku/MPU/wiki/sam9x60_yocto)
@@ -26,7 +27,6 @@
 - [LCD-STFTGZ050DIC40RBS50](https://github.com/zivku/MPU/wiki/stft050)
 
 # stm32 l476rg
-
 - [開發環境建立](https://github.com/zivku/MPU/wiki/stm32)
 - [printf](https://github.com/zivku/MPU/wiki/stm32_print)
 
@@ -35,7 +35,6 @@
 - [開發環境建立](https://github.com/zivku/MPU/wiki/nuvoton)
 
 # Power meter
-
 - [M90E36A](https://github.com/zivku/MPU/wiki/m90e36a)
 - [M90E26A](https://github.com/zivku/MPU/wiki/m90e26a)
 - [MCP39F511](https://github.com/zivku/MPU/wiki/mcp39f511)

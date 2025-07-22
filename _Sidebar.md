@@ -10,6 +10,7 @@
 - [修改引腳定義](https://github.com/zivku/MPU/wiki/pin)
 - [OPCUA教學](https://github.com/zivku/MPU/wiki/opcua)
 - [WSL教學](https://github.com/zivku/MPU/wiki/wsl)
+- [fastboot](https://github.com/zivku/MPU/wiki/fastboot)
 
 # sam9x60
 - [Yocto環境建立](https://github.com/zivku/MPU/wiki/sam9x60_yocto)
