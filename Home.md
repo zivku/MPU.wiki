@@ -19,6 +19,7 @@
 - [Yocto-Uboot_env](https://github.com/zivku/MPU/wiki/yocto_uboot_env)
 - [Yocto-加入套件與函式庫](https://github.com/zivku/MPU/wiki/yocto_lib)
 - [Yocto-Service建立](https://github.com/zivku/MPU/wiki/yocto_service)
+- [Yocto-dt-overlay修改教學](https://github.com/zivku/MPU/wiki/yocto_dt_overlay)
 - [Yocto-NandFlash](https://github.com/zivku/MPU/wiki/yocto_sam9x60_samba)
 
 # RGB panel
