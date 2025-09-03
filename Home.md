@@ -56,6 +56,7 @@
 
 # other
 
+- [CAN_FD-mcp251xfd](https://github.com/zivku/MPU/wiki/can_fd)
 - [Audio-wm8751](https://github.com/zivku/MPU/wiki/wm8751)
 - [sqlite3](https://github.com/zivku/MPU/wiki/sqlite3)
 - [壓力感測器-B109](https://github.com/zivku/MPU/wiki/b109)
